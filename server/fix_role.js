@@ -1,0 +1,1 @@
+const mongoose=require('mongoose'); mongoose.connect('mongodb://127.0.0.1:27017/question_randomizer').then(async () => { await mongoose.connection.db.collection('users').updateOne({email: 'harshkilledar08@gmail.com'}, { $set: {role: 'admin'} }); console.log('Updated'); process.exit(0); })
